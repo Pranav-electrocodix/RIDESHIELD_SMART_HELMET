@@ -110,6 +110,15 @@ RideShield is an electronic safety prototype developed for rider safety applicat
 
 **Pranav Krishna**
 
+
+---
+
+## Project Demonstration
+
+🏍️ **RideShield Smart Helmet – Working Prototype**
+
+📹 [Watch the Project Demonstration on Instagram](https://www.instagram.com/reel/DhQISeDSsLe/?gwpx=MWdxbTNuczB1c3Nwbg==)
+
 GitHub: [@Pranav-electrocodix](https://github.com/Pranav-electrocodic)
 
 ---
